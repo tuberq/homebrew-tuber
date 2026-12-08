@@ -6,7 +6,7 @@ Homebrew tap for [Tuber](https://github.com/tuberq/tuber) — a fast work queue 
 
 | Formula | Description | Version | Source |
 |---------|-------------|---------|--------|
-| `tuber` | Work queue server | 0.17.0 | [tuberq/tuber](https://github.com/tuberq/tuber) |
+| `tuber` | Work queue server | 0.18.0 | [tuberq/tuber](https://github.com/tuberq/tuber) |
 | `tuber-tui` | Terminal UI for monitoring and managing queues | 0.23.0 | [tuberq/tuber-rs](https://github.com/tuberq/tuber-rs) |
 | `tuber-cli` | CLI client for interacting with queues | 0.23.0 | [tuberq/tuber-rs](https://github.com/tuberq/tuber-rs) |
 
