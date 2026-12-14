@@ -1,28 +1,28 @@
 class Tuber < Formula
   desc "A fast work queue - Rust rewrite of beanstalkd"
   homepage "https://github.com/tuberq/tuber"
-  version "0.28.0"
+  version "0.29.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/tuberq/tuber/releases/download/v0.28.0/tuber-aarch64-apple-darwin.tar.gz"
-      sha256 "992999f753d4fa7662c8774265e021e59631d2bce7fe8166f8ac95b57236a0a5"
+      url "https://github.com/tuberq/tuber/releases/download/v0.29.0/tuber-aarch64-apple-darwin.tar.gz"
+      sha256 "d0332a3f9bab0c08c013c44a1352b4dd4f10f5daeaa0e097716be81f2dc45abe"
     end
     on_intel do
-      url "https://github.com/tuberq/tuber/releases/download/v0.28.0/tuber-x86_64-apple-darwin.tar.gz"
-      sha256 "bcc5f6469a0c94a09cd48d4a612e98bcd3a1484831c1b3afb8fdaedcdf35c86a"
+      url "https://github.com/tuberq/tuber/releases/download/v0.29.0/tuber-x86_64-apple-darwin.tar.gz"
+      sha256 "46c1ab2ba6ebae4d0006e6986b1025ad2aa12575b36de28e0ab82a478018d37d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/tuberq/tuber/releases/download/v0.28.0/tuber-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "b675670c64d1770aeee57aa1e3d1163cac7b5d756313a4d21ce698bf137bfc6f"
+      url "https://github.com/tuberq/tuber/releases/download/v0.29.0/tuber-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "756f0d6197a67166915ef35208c344e7bd4c17b5e0f3b3e7272743efb3864c91"
     end
     on_intel do
-      url "https://github.com/tuberq/tuber/releases/download/v0.28.0/tuber-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "49180262a54ff2363ec42fee5884d62be0f12807a1ec258326d94f48505ef3c9"
+      url "https://github.com/tuberq/tuber/releases/download/v0.29.0/tuber-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "b359c8142e4cd3143ed5b6bcf6f4f03712e375189f4cd7f0380a1725b4580f78"
     end
   end
 
