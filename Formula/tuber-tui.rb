@@ -1,28 +1,28 @@
 class TuberTui < Formula
   desc "Terminal UI for tuber work queue"
   homepage "https://github.com/tuberq/tuber-rs"
-  version "0.28.1"
+  version "0.29.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/tuberq/tuber-rs/releases/download/v0.28.1/tuber-tui-aarch64-apple-darwin.tar.gz"
-      sha256 "d6d01f6ae287a3ba4a849202fef252a603ed52501b8fba66db2c0fc6df371df3"
+      url "https://github.com/tuberq/tuber-rs/releases/download/v0.29.0/tuber-tui-aarch64-apple-darwin.tar.gz"
+      sha256 "746dc951a77f4d57c63331e9894c71eb52428a3dacbe269e2d80f2661d616408"
     end
     on_intel do
-      url "https://github.com/tuberq/tuber-rs/releases/download/v0.28.1/tuber-tui-x86_64-apple-darwin.tar.gz"
-      sha256 "9832a2bc839a85313b99c8e6170164a720e3f789c35cd6c9f549f68290dfec78"
+      url "https://github.com/tuberq/tuber-rs/releases/download/v0.29.0/tuber-tui-x86_64-apple-darwin.tar.gz"
+      sha256 "990885427ab749eec7edf760120fc5242f33258c1595bbfb1b43e2ea080fd8ee"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/tuberq/tuber-rs/releases/download/v0.28.1/tuber-tui-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "7363c00f23a953fe4fc229cfc94c87b105cfeb24f7c2c7def4e7b6508a1dffcb"
+      url "https://github.com/tuberq/tuber-rs/releases/download/v0.29.0/tuber-tui-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "2827fbbfc1a61a7b72c4ecabf1ebbe73818259742d4662e4474828e017d7e9a9"
     end
     on_intel do
-      url "https://github.com/tuberq/tuber-rs/releases/download/v0.28.1/tuber-tui-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "c8f63f89a49fd639347539c644912e6caad4269457f8d890fbc9cee7d0d924be"
+      url "https://github.com/tuberq/tuber-rs/releases/download/v0.29.0/tuber-tui-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "1cebfa091dfefbb868ce15b17912ffbf2718c5415a3f7da6d56500d73f40a3fe"
     end
   end
 

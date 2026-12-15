@@ -1,28 +1,28 @@
 class TuberCli < Formula
   desc "CLI client for tuber work queue"
   homepage "https://github.com/tuberq/tuber-rs"
-  version "0.28.1"
+  version "0.29.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/tuberq/tuber-rs/releases/download/v0.28.1/tuber-cli-aarch64-apple-darwin.tar.gz"
-      sha256 "c8b12fad10a8a03d4c3910949e5c8457050e907dc378e3a26e3f721dcdbcf703"
+      url "https://github.com/tuberq/tuber-rs/releases/download/v0.29.0/tuber-cli-aarch64-apple-darwin.tar.gz"
+      sha256 "a513802ff8d20d199ff275181302b2c2992a604b7e0a8d1bbed27fdd3628e079"
     end
     on_intel do
-      url "https://github.com/tuberq/tuber-rs/releases/download/v0.28.1/tuber-cli-x86_64-apple-darwin.tar.gz"
-      sha256 "56c6f6e3a65cc76aa5e138791915a7a39795eaed7ab0b7b5dce8732ca7a63528"
+      url "https://github.com/tuberq/tuber-rs/releases/download/v0.29.0/tuber-cli-x86_64-apple-darwin.tar.gz"
+      sha256 "24a312cb600c6d806e42b2a294584075f4fe31e93d4e9ae6a83792a6370b9140"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/tuberq/tuber-rs/releases/download/v0.28.1/tuber-cli-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "de6127b314006e113a7b81296fedd16ba0bca9a2045e307a37bdeceaee9d3414"
+      url "https://github.com/tuberq/tuber-rs/releases/download/v0.29.0/tuber-cli-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "196db31855797c07c29e8b3c90ddf7d17ad608953ee54479a6597947609229e2"
     end
     on_intel do
-      url "https://github.com/tuberq/tuber-rs/releases/download/v0.28.1/tuber-cli-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "0d380946e3729b4893707a45ba3d29fea9701d1776640547dc6c7c9e1374216a"
+      url "https://github.com/tuberq/tuber-rs/releases/download/v0.29.0/tuber-cli-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "c50b3aab4958c072eda7ecd6d28d53a5f43f5132bec0f67d640ef679d2149407"
     end
   end
 
