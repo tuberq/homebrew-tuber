@@ -1,28 +1,28 @@
 class Tuber < Formula
   desc "A fast work queue - Rust rewrite of beanstalkd"
   homepage "https://github.com/tuberq/tuber"
-  version "0.30.0"
+  version "0.31.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/tuberq/tuber/releases/download/v0.30.0/tuber-aarch64-apple-darwin.tar.gz"
-      sha256 "64a7945bf5fb2dd39444ea4408657fabcfd1a0362d0c071035116995b9b32cc3"
+      url "https://github.com/tuberq/tuber/releases/download/v0.31.0/tuber-aarch64-apple-darwin.tar.gz"
+      sha256 "9be3acbd11bf4725ab8df8109aa3f1a2b285640f8d5c52a3aefab5159ffe83be"
     end
     on_intel do
-      url "https://github.com/tuberq/tuber/releases/download/v0.30.0/tuber-x86_64-apple-darwin.tar.gz"
-      sha256 "18ff53b7ca03a34697a9c150f29410824ca40fb141290de755bdf87befd0c164"
+      url "https://github.com/tuberq/tuber/releases/download/v0.31.0/tuber-x86_64-apple-darwin.tar.gz"
+      sha256 "ede0fc592f30fdac6f8887673d1d2ebaec30c1a7ef65d563487a36d571837ffd"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/tuberq/tuber/releases/download/v0.30.0/tuber-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "24da18f8fb07e5fc5f7dff2820d871f333cac88430b3b1303000f18943f86025"
+      url "https://github.com/tuberq/tuber/releases/download/v0.31.0/tuber-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "6d27a7d130e43e1ad8d3e3e4ebe1b604aa1e6a720e1a5afa7e4942c10761108d"
     end
     on_intel do
-      url "https://github.com/tuberq/tuber/releases/download/v0.30.0/tuber-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "7a1cfdbca12e46866ff4379125adfa5e51bda499bb670716bf40658a4a4d8ab9"
+      url "https://github.com/tuberq/tuber/releases/download/v0.31.0/tuber-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "ecac6a7fd3d99db1283b6b6beeaf2b896342c376d2c9afbef996798380e14910"
     end
   end
 
